@@ -1,0 +1,23 @@
+/* A meadow on top, soil below */
+:root {
+  color-scheme: light;
+  --bg: #eef3e2; --ink: #24331a; --panel: #d7e4bd; --quiet: #93a87a; --button: #35522a; --button-ink: #fff; --focus: #e8442e;
+  --font: "Gill Sans", "Gill Sans MT", Calibri, system-ui, sans-serif; --round: 8px; --width: 680px;
+}
+#count { font-weight: 700; }
+#headline { font-size: 20px; font-weight: 700; min-height: 1.45em; }
+#field { display: grid; grid-template-columns: repeat(var(--w), 1fr); width: 100%; max-width: min(calc(var(--w) * 44px), max(320px, calc((100dvh - 250px) * var(--w) / var(--h)))); margin: 0 auto; border: 4px solid #557a3c; border-radius: 8px; overflow: hidden; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+#field button { display: grid; place-items: center; aspect-ratio: 1; min-height: 0; padding: 0; border-radius: 0; background: #d9c29b; color: var(--ink); font-size: clamp(13px, calc(56vw / var(--w)), 22px); font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; font-weight: 800; line-height: 1; }
+#field .odd { background: #d1b88e; }
+#field .closed { background: #8fbe68; }
+#field .closed.odd { background: #84b35d; }
+#field .closed:hover { background: #a8d381; }
+#field button:focus-visible { outline-offset: -3px; z-index: 1; }
+#field .boom { background: #e8442e; }
+#field .last { box-shadow: inset 0 0 0 3px var(--by, transparent); }
+#field svg { width: 68%; height: 68%; }
+.n1 { color: #1f5fc4 !important; } .n2 { color: #2c7a2f !important; } .n3 { color: #c8321d !important; } .n4 { color: #6b2fa8 !important; }
+.n5 { color: #8f3b0c !important; } .n6 { color: #0c7378 !important; } .n7 { color: #24331a !important; } .n8 { color: #5c5c5c !important; }
+.tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+#tools button { min-width: 110px; background: var(--panel); color: var(--ink); }
+#tools [aria-pressed="true"] { background: var(--button); color: var(--button-ink); }

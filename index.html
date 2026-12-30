@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minefield</title>
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/room.css">
+<link rel="stylesheet" href="assets/style.css">
+<main>
+  <div class="top"><h1>Minefield</h1><p id="count"></p></div>
+  <div id="people"></div>
+  <div id="invite"></div>
+  <p id="headline" aria-live="polite"></p>
+  <div id="field" role="group" aria-label="The field"></div>
+  <div class="tools" id="tools" role="group" aria-label="What a tap does">
+    <button type="button" data-tool="dig" aria-pressed="true">Dig</button>
+    <button type="button" data-tool="flag" aria-pressed="false">Flag</button>
+  </div>
+  <div class="tools" id="sizes" role="group" aria-label="Start a new field">
+    <button type="button" data-size="small">New small field</button>
+    <button type="button" data-size="medium">New medium field</button>
+    <button type="button" data-size="large">New large field</button>
+  </div>
+  <p class="rules">A number says how many mines touch that square. Right-click or hold to plant a flag. Tap a number once its mines are flagged to open the rest.</p>
+</main>
+<script src="assets/room.js"></script>
+<script src="assets/game.js"></script>
+</html>

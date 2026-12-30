@@ -1,0 +1,11 @@
+[
+  { "player": 0, "msg": { "type": "new", "size": "huge" }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "new", "size": "small" } },
+  { "player": 1, "msg": { "type": "flag", "cell": 80 } },
+  { "player": 0, "msg": { "type": "dig", "cell": 80 }, "expect": "rejected" },
+  { "player": 1, "msg": { "type": "flag", "cell": 80 } },
+  { "player": 0, "msg": { "type": "dig", "cell": 81 }, "expect": "rejected" },
+  { "player": 0, "msg": { "type": "dig", "cell": 40 } },
+  { "player": 1, "msg": { "type": "flag", "cell": 40 }, "expect": "rejected" },
+  { "player": 1, "msg": null, "expect": "rejected" }
+]
